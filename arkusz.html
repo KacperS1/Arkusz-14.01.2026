@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="PL">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Konfigurator samochodów</title>
+    <style>
+        * {
+            text-align: center;
+            font-family:  Helvetica;
+
+        }
+        header {
+            color: white;
+            padding: 2px;
+            background-color: darkgreen;
+        }
+        nav {
+            color:white;
+            padding: 2px;
+            background-color: forestgreen;
+        }
+        footer {
+            color:white;
+            padding: 2px;
+            background-color: darkgreen;
+        }
+        #Lewa { 
+            width: 33.3%;
+            background-color: lightgreen;
+            height: 550px;
+            padding: 10px 0px 0px 0px;
+            
+        }
+        #center {
+              width: 33.3%;
+            background-color: lightgreen;
+            height: 550px;
+            padding: 10px 0px 0px 0px;
+            overflow: auto;
+        }
+        #Prawa {
+              width: 33.3%;
+            background-color: lightgreen;
+            height: 550px;
+            padding: 10px 0px 0px 0px;
+        }
+        main {
+            display: flex;
+        }
+        h2 {
+            width: 33%;
+            display: inline-block;
+        }
+        .Lewatabela{
+            border: solid 1px darkgreen;
+            width: 90%;
+            border-collapse: collapse;
+
+        }
+        td {
+            border: solid 1px darkgreen;
+        }
+        tr:hover {
+            background-color: forestgreen;
+        }
+        img {
+            width: 95%;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+        <header>
+            <h1>Serwis konfiguracji samochodów</h1>
+        </header>
+
+        <nav>
+            <h2>Samochody</h2>
+            <h2>Konfigurator</h2>
+            <h2>Kontakt</h2>
+        </nav>
+
+            <main>
+                <section id="Lewa">
+                    <table class="Lewatabela">
+                        <tr>
+                        <td>BM</td>
+                        <td>alfa</td>
+                        <td>zielony</td>
+                        <td>70000</td>
+                        </tr>
+
+                        <tr>
+                            <td>BM</td>
+                            <td>alfa</td>
+                            <td>czarny</td>
+                            <td>73000</td>
+                        </tr>
+
+                          <tr>
+                            <td>BM</td>
+                            <td>alfa</td>
+                            <td>czarny</td>
+                            <td>70000</td>
+                        </tr>
+
+                          <tr>
+                            <td>BM</td>
+                            <td>alfa</td>
+                            <td>zielony metalik</td>
+                            <td>73000</td>
+                        </tr>
+
+                          <tr>
+                            <td>BM</td>
+                            <td>alfa</td>
+                            <td>czerwony metalik</td>
+                            <td>72000</td>
+                        </tr>
+
+                          <tr>
+                            <td>BM</td>
+                            <td>alfa</td>
+                            <td>czarny metalik</td>
+                            <td>71000</td>
+                        </tr>
+                    </table>
+                </section>
+                <section id="center">
+                    <table>
+                            <thead>
+                                <tr>
+                                 <th>Konfiguracja</th>
+                                  <th>Cena</th>
+                                </tr>
+                                     </thead>
+                                         <tbody>
+
+                                         <tr>
+                                  <td colspan="2">
+                                    <img src="mercedes.jpg">
+                                    </td>
+                                        <td rowspan="3" align="center"><b>94000</b></td>
+                                                              </tr>
+
+                                                                 <tr>
+                                                                 <td>Marka</td>
+                                                            <td>BM</td>
+                                                                     </tr>
+
+                                                            <tr>
+                                                             <td>Model</td>
+                                                            <td>beta</td>
+                                                            </tr>
+
+                                                          <tr>
+                                                          <td colspan="2">
+                                                          <img src="bmw.jpg" alt="Konfiguracja 2'>
+                                                          </td>
+
+                                                          <td rowspan="3">77000</td>
+                                                           </tr>
+
+                                                               <tr>
+                                                                <td>Marka</td>
+                                                                <td>BM</td>
+                                                                </tr>
+
+                                                                <tr>
+                                                                <td>Model</td>
+                                                                <td>beta</td>
+                                                                 </tr>
+                                                                </tbody>
+</table>    
+            
+                </section>
+                <section id="Prawa">
+                    <h3>111 222 444</h3>
+                    <img src="charger.jpg" alt="samochód">
+                </section>
+            </main>
+
+        <footer>Stronę wykonał:00000000</footer>
+</body>
+</html>
